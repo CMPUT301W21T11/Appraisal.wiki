@@ -2,7 +2,7 @@
 
 **[PROJECT PROBLEM DESCRIPTION](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Project-Problem-Description)**
 
-** Tools **
+**Tools**
 *[Draw.io](https://app.diagrams.net/#G1ZQbz7IRf9WvZZP72k3Ain-y5OKX4sbM8)
 *[Invision](https://www.invisionapp.com/)
 

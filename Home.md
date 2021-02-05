@@ -5,7 +5,7 @@
 <ul>
     <li>Danh Nguyen</li>
     <li>Steven Heung</li>
-    <li>Put your name here people!!!</li>
+    <li>Justin Monteza</li>
     <li>Put your name here people!!!</li>
     <li>Put your name here people!!!</li>
     <li>Put your name here people!!!</li>

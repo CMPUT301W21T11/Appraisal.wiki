@@ -8,7 +8,7 @@
 * [PLANNING SHEET - Smartsheet](https://www.smartsheet.com/sprint-planning#preparing-for-a-sprint-planning-meeting)
 
 **MEETING NOTES**
-  * [Feb 4](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,Feb-4)
+  * [Feb 4](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Feb-4)
   * [Feb 11](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Feb-11)
   * [Feb 18](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Feb-18)
   * [Feb 25](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Feb-25)

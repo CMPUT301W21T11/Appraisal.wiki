@@ -5,6 +5,7 @@
 **TOOLS**
 * [UML - Draw.io](https://app.diagrams.net/#G1ZQbz7IRf9WvZZP72k3Ain-y5OKX4sbM8)
 * [MOCKUP - Invision](https://www.invisionapp.com/)
+* [PLANNING SHEET - Smartsheet](https://www.smartsheet.com/sprint-planning#preparing-for-a-sprint-planning-meeting)
 
 **MEETING NOTES**
   * [Feb 4](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Feb-4)

@@ -1,4 +1,6 @@
 - [Home](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki)
 
 - Meeting Notes
-  * [Fri, Feb 12](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Feb-12)
+  * [Feb 11](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Feb-11)
+  * [Feb 18](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Feb-18)
+  * [Feb 25](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Feb-25)

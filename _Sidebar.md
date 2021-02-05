@@ -8,3 +8,5 @@
   * [Feb 25](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Feb-25)
   * [Mar 4](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Mar-4)
   * [Mar 11](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Mar-11)
+  * [Mar 18](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Mar-18)
+  * [Mar 25](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Mar-25)

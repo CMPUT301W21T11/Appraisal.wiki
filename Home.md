@@ -8,6 +8,6 @@
     <li>Justin Monteza</li>
     <li>Ayman Abdelfattah</li>
     <li>Raamish Naveed</li>
-    <li>Put your name here people!!!</li>
+    <li>Urvi Patel</li>
     <li>Put your name here people!!!</li>
 </ul>

@@ -1,4 +1,4 @@
-[Home](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki)
+[HOME](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki)
 
 **[PROJECT PROBLEM DESCRIPTION](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Project-Problem-Description)**
 

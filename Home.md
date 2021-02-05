@@ -4,7 +4,7 @@
 <h3>Members</h3>
 <ul>
     <li>Danh Nguyen</li>
-    <li>Put your name here people!!!</li>
+    <li>Justin Monteza</li>
     <li>Put your name here people!!!</li>
     <li>Put your name here people!!!</li>
     <li>Put your name here people!!!</li>

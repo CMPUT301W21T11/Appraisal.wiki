@@ -7,6 +7,7 @@
 * [MOCKUP - Invision](https://www.invisionapp.com/)
 * [PLANNING SHEET - Smartsheet](https://www.smartsheet.com/sprint-planning#preparing-for-a-sprint-planning-meeting)
 * [SHARED GOOGLE DRIVE](https://drive.google.com/drive/u/0/folders/0AIJJaKhLd62CUk9PVA)
+
 **MEETING NOTES**
   * [Feb 4](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Feb-4)
   * [Feb 11](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Feb-11)

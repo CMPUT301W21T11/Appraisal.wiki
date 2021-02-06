@@ -1,3 +1,4 @@
+# Thu, Feb 4
 TODO:
 1. <s>Coming up with an elegant, presentable name.</s> Current name: Appraisal
 2. Figure the requirements. Breakdown the parts

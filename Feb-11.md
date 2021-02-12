@@ -3,6 +3,9 @@ Complete:
 * App name finalized (Appraisal)
 * Part of the user story completed. Awaiting feedback
 
-Plans: 
+Plans (TODO before next meeting): 
 * Complete the rest of user story.
-* Start on App UI mockup and UML design
+* Feature risk assessment
+* Feature story point assessment
+* Finish App UI mockup first draft (i.e. GUI design)
+* finalize UML design

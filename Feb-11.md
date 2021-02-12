@@ -4,6 +4,7 @@ Complete:
 * Part of the user story completed. Awaiting feedback
 
 Plans (TODO before next meeting): 
+* Project part 2.
 * Complete the rest of user story.
 * Feature risk assessment
 * Feature story point assessment

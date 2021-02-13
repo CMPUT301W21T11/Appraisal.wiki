@@ -9,8 +9,8 @@
 * [SHARED GOOGLE DRIVE](https://drive.google.com/drive/u/0/folders/0AIJJaKhLd62CUk9PVA)
 
 **MEETING NOTES**
-Feb
-  * [4](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Feb-4),[11 (https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Feb-11),[18](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Feb-18)[25](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Feb-25)
+
+  * Feb[4](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Feb-4),[11 (https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Feb-11),[18](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Feb-18)[25](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Feb-25)
   * [Mar 4](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Mar-4)
   * [Mar 11](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Mar-11)
   * [Mar 18](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Mar-18)

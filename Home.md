@@ -11,3 +11,8 @@
     <li>Urvi Patel</li>
     <li>Mazen ElBaz</li>
 </ul>
+
+<h3>Project initiation guidelines</h3>
+<ul>
+    <li>Android SDK as follow</li>
+</ul>

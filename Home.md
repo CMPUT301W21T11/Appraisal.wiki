@@ -17,11 +17,12 @@
     <li>Android SDK as follow <a href="https://developer.android.com/distribute/best-practices/develop/target-sdk">here</a>. A the time of written (Feb 2021), reccomend API level 30.</li>
     <li>For compatibility between Android Studio and Intellij, setting as follow <a href="https://stackoverflow.com/questions/62678785/android-support-plugin-for-intellij-idea-or-android-studio-cannot-open-this-pr/65453722">here</a>.</li>
     <li>.gitignore should include at least:
-        <ul>
+        <ul><br>
             <li>.idea/ </li>
             <li>gradle/wrapper/</li>
             <li>gradle.properties</li>
             <li>settings.gradle</li>
+            <br>
         </ul>
     </li>
     <li>Java SDK either 14.0 or higher, or 8.0 for legacy support.</li>

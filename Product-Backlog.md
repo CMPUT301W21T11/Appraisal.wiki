@@ -1,3 +1,4 @@
+[Latest Changes](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4829442)
 ID| Done | Requirement | Rationale | Size | Risk
 | :-------------: | :-------------: | :------------- | :-------------: | :-------------: | :-------------: |
 | 1 | x | As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials. | * | * | * |

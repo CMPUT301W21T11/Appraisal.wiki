@@ -67,94 +67,94 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 ## Questions
 |**US 02.01.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an experimenter, I want to ask a question about an experiment|
+|Rational:|So that I could ask for more clarification or details.|
+|Risk level:|Medium (Fairly important to have a way to communicate but have workarounds)|
 
 |**US 02.02.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an experimenter or owner, I want to ask to reply to questions about an experiment.|
+|Rational:|It is so that I can answer those questions raised by the participants.|
+|Risk level:|Medium (Required if decided to implement 02.01.01)|
 
 |**US 02.03.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an experimenter or owner, I want to browse questions and replies about an experiment.|
+|Rational:| It is so that I do not need to ask duplicate questions and to potentially help with other’s questions.|
+|Risk level:|Medium (Required if decided to implement 02.01.01)|
 
 ## QR Codes
 |**US 03.01.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result (for instance PASS for a binomial trial I subscribed to).|
+|Rational:|So that I can quickly switch to the experiment and record the result without manually opening the app.|
+|Risk level:|Low (Not a critical feature given its complexity to implement)|
 
 |**US 03.02.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribed to.|
+|Rational:|Because it is often easier to scan QR code than manually opening the app.|
+|Risk level:|Low (Not a critical feature given its complexity to implement)|
 
 |**US 03.03.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an experimenter, I want to be able to register an arbitrary bar code (such as one off of your favorite book) to act on a specific experiment result for a trial.|
+|Rational:|So that I do not need to generate and print my own barcode.|
+|Risk level:| Low (Nice to have if decided to implement US 03.01.01)|
 
 ## User profile
 |**US 04.01.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an owner or experimenter, I want a profile with a unique username and my contact information.|
+|Rational:|This will help in knowing how much contribution I made to different experiments. And having my contact information would make me reachable by other contributors where we can discuss our results.|
+|Risk level:|High|
 
 |**US 04.02.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an owner or experimenter, I want to edit the contact information in my profile.|
+|Rational:|My information is out of date, and needs to be updated.|
+|Risk level:|Medium|
 
 |**US 04.03.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an owner or experimenter, I want to retrieve and show the profile of a presented username|
+|Rational:|This will allow me to get in touch with other contributors and ask them how they were able to achieve their results.|
+|Risk level:|High (Since we are implementing 04.01.01, it makes sense to read the contact info of other participants.)|
 
 ## Searching
 |**US 05.01.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an experimenter, I want to specify a keyword, and search for all experiments that are available.|
+|Rational:|So that I can find the experiments I’m interested in more efficiently.|
+|Risk level:|High (can’t subscribe to an experiment if you can’t find one)|
 
 |**US 05.02.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an experimenter, I want search results to show each experiment with its description, owner username, and status.|
+|Rational:|So that I don’t need to click into the experiment every time I want to check its details.|
+|Risk level:|Medium (It will be nice to know the details of an experiment at a glance)|
 
 ## Location
 |**US 06.01.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an owner, I want to specify if a Geo-location is required or not for trials.|
+|Rational:|Some experiments I create are location-dependent, and knowing where an experimenter carried out the trials is important in understanding the results.|
+|Risk level:|Medium|
 
 |**US 06.02.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an experimenter, I want to add Geo-location to experimental trials that need it.|
+|Rational:|This will help other contributors gain a better understanding on how I achieved my results.|
+|Risk level:|Medium|
 
 |**US 06.03.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an experimenter, I want to be warned about geo-location trials.|
+|Rational:| I would not like to share my location at all times, and I should be aware if a trial requires me to do so.|
+|Risk level:|Medium|
 
 |**US 06.04.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an experimenter, I want to see a map of geo-locations of a geo-location enabled experiment.|
+|Rational:|By doing so, I will be able to easily mark where I carried out my experiment, and also see all the locations where trials have been conducted.|
+|Risk level:|Low|

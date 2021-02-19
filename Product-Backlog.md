@@ -1,4 +1,5 @@
 [Latest Changes](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4829442)
+Last modified: Sunday, 14 February 2021, 1:38 PM
 ID | US | Done | Requirement | Rationale | Size | Risk
 | :-------------: | :-------------: | :-------------: | :------------- | :-------------: | :-------------: | :-------------: |
 | 1 | US 01.01.01 | x | As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials. | * | * | * |

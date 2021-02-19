@@ -30,35 +30,130 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 
 |**US 01.04.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an owner or experimenter, I want to subscribe to an experiment to participate in it|
+|Rational:|Because I found it interesting and I’d like to see the results. I’d also like to replicate this experiment if possible.|
+|Risk level:|High|
 
 |**US 01.05.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.|
+|Rational:|Because I subscribed to the experiment and I can conduct the experiment.|
+|Risk level:|High|
 
 |**US 01.06.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an owner or experimenter, I want to see histograms of the results of trials.|
+|Rational:|So that I can quickly and easily visualize the experiment result.|
+|Risk level:|Medium (This is a pretty good way to visualize the result)|
 
 |**US 01.07.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
-|Requirement:||
-|Rational:||
-|Risk level:||
+|Requirement:|As an owner or experimenter, I want to see plots of the results of trials over time.|
+|Rational:|So that I can see the progress of the experiment and how the result evolves over time.|
+|Risk level:|Low (Not very useful but nice to have)|
 
 |**US 01.08.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:|As an owner, I want to ignore certain experimenters' results.|
+|Rational:|It is to prevent trolls, bots and spammers from contaminating the experiment.|
+|Risk level:|Medium (Having a way to moderate experimenters is significant)|
+
+|**US 01.09.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:|As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about current trials.|
+|Rational:|So that I can draw a statistical conclusion from my experiment.|
+|Risk level:|Low (Probably not a lot of people know what those statistics mean. Nice to have for people who knows)|
+
+## Questions
+|**US 02.01.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:||
 |Rational:||
 |Risk level:||
 
-|**US 01.09.01**||
+|**US 02.02.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:||
+|Rational:||
+|Risk level:||
+
+|**US 02.03.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:||
+|Rational:||
+|Risk level:||
+
+## QR Codes
+|**US 03.01.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:||
+|Rational:||
+|Risk level:||
+
+|**US 03.02.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:||
+|Rational:||
+|Risk level:||
+
+|**US 03.03.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:||
+|Rational:||
+|Risk level:||
+
+## User profile
+|**US 04.01.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:||
+|Rational:||
+|Risk level:||
+
+|**US 04.02.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:||
+|Rational:||
+|Risk level:||
+
+|**US 04.03.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:||
+|Rational:||
+|Risk level:||
+
+## Searching
+|**US 05.01.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:||
+|Rational:||
+|Risk level:||
+
+|**US 05.02.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:||
+|Rational:||
+|Risk level:||
+
+## Location
+|**US 06.01.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:||
+|Rational:||
+|Risk level:||
+
+|**US 06.02.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:||
+|Rational:||
+|Risk level:||
+
+|**US 06.03.01**||
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:||
+|Rational:||
+|Risk level:||
+
+|**US 06.04.01**||
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:||
 |Rational:||

@@ -107,7 +107,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an owner or experimenter, I want a profile with a unique username and my contact information.|
 |Rational:|This will help in knowing how much contribution I made to different experiments. And having my contact information would make me reachable by other contributors where we can discuss our results.|
-|Risk level:|High|
+|Risk level:|Medium (Users can be anonymous)|
 
 |**US 04.02.01**|ID: 017|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
@@ -119,7 +119,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an owner or experimenter, I want to retrieve and show the profile of a presented username|
 |Rational:|This will allow me to get in touch with other contributors and ask them how they were able to achieve their results.|
-|Risk level:|High (Since we are implementing 04.01.01, it makes sense to read the contact info of other participants.)|
+|Risk level:|Medium (It makes sense to read the contact info of other participants.)|
 
 ## Searching
 |**US 05.01.01**|ID: 019|

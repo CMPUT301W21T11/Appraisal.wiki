@@ -15,6 +15,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Requirement: |As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials. |
 |Rational:    |So that other users could replicate and review my experiment.|
 |Risk level:  |High|
+|Size:        |4|
 
 |**US 01.02.01**|ID: 002|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|

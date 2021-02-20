@@ -107,7 +107,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an owner or experimenter, I want a profile with a unique username and my contact information.|
 |Rational:|This will help in knowing how much contribution I made to different experiments. And having my contact information would make me reachable by other contributors where we can discuss our results.|
-|Risk level:|Medium (Users can be anonymous)|
+|Risk level:|High|
 
 |**US 04.02.01**|ID: 017|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|

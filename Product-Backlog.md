@@ -156,5 +156,5 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |**US 06.04.01**|ID: 024|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an experimenter, I want to see a map of geo-locations of a geo-location enabled experiment.|
-|Rational:|By doing so, I will be able to easily mark where I carried out my experiment, and also see all the locations where trials have been conducted.|
+|Rational:|By doing so, I will be able to easily mark where I carried out my experiment, and also see all the locations where trials have been conducted for other experimenters.|
 |Risk level:|Low|

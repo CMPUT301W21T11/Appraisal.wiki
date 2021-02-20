@@ -26,7 +26,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added.|
 |Rational:|Because enough data has been collected or the data limit has been reached.|
-|Risk level:|High (too much data might cause slow down or malfunction)|
+|Risk level:|High (too much data might break the app)|
 
 |**US 01.04.01**|ID: 004|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|

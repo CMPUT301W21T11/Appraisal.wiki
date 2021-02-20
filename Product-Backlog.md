@@ -43,7 +43,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Requirement:|As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.|
 |Rationale:|Because I subscribed to the experiment and I can conduct the experiment.|
 |Risk level:|High|
-|Size:|| 
+|Size:|5| 
 
 |**US 01.06.01**|ID: 006|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|

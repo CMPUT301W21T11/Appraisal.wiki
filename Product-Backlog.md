@@ -88,13 +88,13 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result (for instance PASS for a binomial trial I subscribed to).|
 |Rational:|So that I can quickly switch to the experiment and record the result without manually opening the app.|
-|Risk level:|Low (Not a critical feature given its complexity to implement)|
+|Risk level:|Low (Not a critical feature given that the user can already do that via the app)|
 
 |**US 03.02.01**|ID: 014|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribed to.|
 |Rational:|Because it is often easier to scan QR code than manually opening the app.|
-|Risk level:|Low (Not a critical feature given its complexity to implement)|
+|Risk level:|Low (Not a critical feature given that the user can already do that via the app)|
 
 |**US 03.03.01**|ID: 015|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|

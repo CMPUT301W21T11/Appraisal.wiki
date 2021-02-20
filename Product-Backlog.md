@@ -22,6 +22,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Requirement:|As an owner, I want to unpublish an experiment. |
 |Rational:|Because the experiment is outdated or the experiment methodology is unsatisfactory.|
 |Risk level: |Medium (Uncommon but somewhat important)|
+|Size:||       
 
 |**US 01.03.01**|ID: 003|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|

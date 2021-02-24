@@ -1,1 +1,1 @@
-# Part 2
+# [Part 2](https://github.com/CMPUT301W21T11/Appraisal/wiki/User-Interface-Mockups#Part2)

@@ -6,7 +6,7 @@
 
 **TOOLS**
 * [UML - Draw.io](https://app.diagrams.net/#G1ZQbz7IRf9WvZZP72k3Ain-y5OKX4sbM8)
-* [MOCKUP - Figma](https://www.figma.com/file/2xCUfkGEK0fbSK1UxIPnkv/Material-Baseline-Design-Kit-Community?node-id=31%3A5908)
+* [MOCKUP - Figma](https://www.figma.com/file/2xCUfkGEK0fbSK1UxIPnkv/Material-Baseline-Design-Kit-Community?node-id=5%3A5814)
 * [PLANNING SHEET - Smartsheet](https://www.smartsheet.com/sprint-planning#preparing-for-a-sprint-planning-meeting)
 * [SHARED GOOGLE DRIVE](https://drive.google.com/drive/u/0/folders/0AIJJaKhLd62CUk9PVA)
 

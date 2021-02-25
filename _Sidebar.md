@@ -19,4 +19,4 @@
   * Apr [1](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Apr-1)
 
 **DELIVERABLES**
-* [Project Part 2](https://github.com/CMPUT301W21T11/Appraisal/wiki/Project-Part-2-Deliverables)
+* [Project Part 2](https://github.com/CMPUT301W21T11/Appraisal/wiki#project-part-2-deliverables)

@@ -1,3 +1,6 @@
+<p align="center">
+  <img align="center" src="https://github.com/CMPUT301W21T11/Appraisal/blob/master/doc/logo_transparent.png" width="100">
+</p>
 <h1 align="center">Appraisal wiki</h1>
 <h3 align="center">Team 11, CMPUT301</h3>
 

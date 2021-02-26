@@ -1,1 +1,7 @@
-UI Mockup
+![](https://github.com/CMPUT301W21T11/Appraisal/blob/master/doc/Mockup_1.png)
+![](https://github.com/CMPUT301W21T11/Appraisal/blob/master/doc/Mockup_2.png)
+![](https://github.com/CMPUT301W21T11/Appraisal/blob/master/doc/Mockup_3.png)
+![](https://github.com/CMPUT301W21T11/Appraisal/blob/master/doc/Mockup_4.png)
+![](https://github.com/CMPUT301W21T11/Appraisal/blob/master/doc/Mockup_5.png)
+![](https://github.com/CMPUT301W21T11/Appraisal/blob/master/doc/Mockup_6.png)
+![](https://github.com/CMPUT301W21T11/Appraisal/blob/master/doc/Mockup_7.png)

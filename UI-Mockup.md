@@ -1,4 +1,4 @@
-[1 Screen per page (PDF)](https://github.com/CMPUT301W21T11/Appraisal/raw/master/doc/UI%20Mockup%20-%20Final.pdf)
+[1 screen per page (PDF)](https://github.com/CMPUT301W21T11/Appraisal/raw/master/doc/UI%20Mockup%20-%20Final.pdf)
 ![](https://github.com/CMPUT301W21T11/Appraisal/blob/master/doc/Mockup_1.png)
 ![](https://github.com/CMPUT301W21T11/Appraisal/blob/master/doc/Mockup_2.png)
 ![](https://github.com/CMPUT301W21T11/Appraisal/blob/master/doc/Mockup_3.png)

@@ -20,5 +20,5 @@
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/Product-Backlog">Product Backlog</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UI-Mockup">User Interface Mockup</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UI-Storyboard">User Interface Storyboard</a></li>
-    <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UML-Class-Diagram">Object-Oriented Analysis</a></li>
+    <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UML-Class-Diagram">Object-Oriented Analysis (UML)</a></li>
 </ul>

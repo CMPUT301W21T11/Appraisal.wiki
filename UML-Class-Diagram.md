@@ -1,1 +1,1 @@
-UML Class Diagram
+![](https://github.com/CMPUT301W21T11/Appraisal/blob/master/doc/UML/feb_26.png)

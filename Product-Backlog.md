@@ -1,6 +1,6 @@
 [Latest Changes](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4829442)
 
-# User Stories and Rationals
+# User Stories and Rationales
 
 ### Risk levels:
 * Low: Nice to have features

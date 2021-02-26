@@ -1,7 +1,5 @@
 [Latest Changes](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4829442)
 
-Last update: Sunday, 19 February 2021, 1:38 PM
-
 # User Stories and Rationals
 
 ### Risk levels:
@@ -21,6 +19,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 * 4: high work complexity; a high amount of work; slight uncertainty
 * 5: high work complexity; a high amount of work; high uncertainty
 
+
 ## Experiment
 |**US 01.01.01**|ID: 001|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
@@ -30,6 +29,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Story Points:|5|
 |Status:|Not started|
 
+
 |**US 01.02.01**|ID: 002|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an owner, I want to unpublish an experiment. |
@@ -37,6 +37,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Risk level: |Medium (Uncommon but somewhat important)|
 |Story Points:|1|
 |Status:|Not started|       
+
 
 |**US 01.03.01**|ID: 003|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
@@ -46,6 +47,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Story Points:|1|
 |Status:|Not started| 
 
+
 |**US 01.04.01**|ID: 004|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an owner or experimenter, I want to subscribe to an experiment to participate in it|
@@ -53,6 +55,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Risk level:|High|
 |Story Points:|2|
 |Status:|Not started| 
+
 
 |**US 01.05.01**|ID: 005|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
@@ -62,6 +65,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Story Points:|5|
 |Status:|Not started|
 
+
 |**US 01.06.01**|ID: 006|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an owner or experimenter, I want to see histograms of the results of trials.|
@@ -69,6 +73,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Risk level:|Medium (This is a pretty good way to visualize the result)|
 |Story Points:|3|
 |Status:|Not started|
+
 
 |**US 01.07.01**|ID: 007|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
@@ -78,6 +83,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Story Points:|4|
 |Status:|Not started|
 
+
 |**US 01.08.01**|ID: 008|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an owner, I want to ignore certain experimenters' results.|
@@ -86,6 +92,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Story Points:|1|
 |Status:|Not started|
 
+
 |**US 01.09.01**|ID: 009|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about current trials.|
@@ -93,6 +100,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Risk level:|Low (Probably not a lot of people know what those statistics mean. Nice to have for people who knows)|
 |Story Points:|2|
 |Status:|Not started|
+
 
 ## Questions
 |**US 02.01.01**|ID: 010|
@@ -103,6 +111,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Story Points:|4|
 |Status:|Not started|
 
+
 |**US 02.02.01**|ID: 011|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an experimenter or owner, I want to ask to reply to questions about an experiment.|
@@ -110,6 +119,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Risk level:|Medium (Required if decided to implement 02.01.01)|
 |Story Points:|3|
 |Status:|Not started| 
+
 
 |**US 02.03.01**|ID: 012|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
@@ -119,22 +129,25 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Story Points:|2|
 |Status:|Not started| 
 
+
 ## QR Codes
 |**US 03.01.01**|ID: 013|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result (for instance PASS for a binomial trial I subscribed to).|
 |Rationale:|So that I can quickly switch to the experiment and record the result without manually opening the app.|
-|Risk level:|Low (Not a critical feature given that the user can already do that via the app)|
+|Risk level:|Low (Not a critical feature, given that the user can already do that via the app)|
 |Story Points:|3|
 |Status:|Not started| 
+
 
 |**US 03.02.01**|ID: 014|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an experimenter, I want to be able to scan QR codes to indicate success or failure, or increment counts for trials I subscribed to.|
 |Rationale:|Because it is often easier to scan QR code than manually opening the app.|
-|Risk level:|Low (Not a critical feature given that the user can already do that via the app)|
+|Risk level:|Low (Not a critical feature, given that the user can already do that via the app)|
 |Story Points:|5|
 |Status:|Not started|
+
 
 |**US 03.03.01**|ID: 015|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
@@ -143,6 +156,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Risk level:| Low (Nice to have if decided to implement US 03.01.01)|
 |Story Points:|4|
 |Status:|Not started| 
+
 
 ## User profile
 |**US 04.01.01**|ID: 016|
@@ -153,6 +167,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Story Points:|5|
 |Status:|Not started| 
 
+
 |**US 04.02.01**|ID: 017|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an owner or experimenter, I want to edit the contact information in my profile.|
@@ -161,6 +176,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Story Points:|2|
 |Status:|Not started| 
 
+
 |**US 04.03.01**|ID: 018|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an owner or experimenter, I want to retrieve and show the profile of a presented username|
@@ -168,6 +184,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Risk level:|Medium (It makes sense to read the contact info of other participants.)|
 |Story Points:|3|
 |Status:|Not started|
+
 
 ## Searching
 |**US 05.01.01**|ID: 019|
@@ -178,6 +195,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Story Points:|3|
 |Status:|Not started| 
 
+
 |**US 05.02.01**|ID: 020|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an experimenter, I want search results to show each experiment with its description, owner username, and status.|
@@ -185,6 +203,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Risk level:|Medium (It will be nice to know the details of an experiment at a glance)|
 |Story Points:|2|
 |Status:|Not started|
+
 
 ## Location
 |**US 06.01.01**|ID: 021|
@@ -195,6 +214,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Story Points:|1| 
 |Status:|Not started|
 
+
 |**US 06.02.01**|ID: 022|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an experimenter, I want to add Geo-location to experimental trials that need it.|
@@ -203,6 +223,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Story Points:|3|
 |Status:|Not started| 
 
+
 |**US 06.03.01**|ID: 023|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|
 |Requirement:|As an experimenter, I want to be warned about geo-location trials.|
@@ -210,6 +231,7 @@ Last update: Sunday, 19 February 2021, 1:38 PM
 |Risk level:|Medium|
 |Story Points:|1|
 |Status:|Not started| 
+
 
 |**US 06.04.01**|ID: 024|
 |:-----------|:-----------------------------------------------------------------------------------------------------------|

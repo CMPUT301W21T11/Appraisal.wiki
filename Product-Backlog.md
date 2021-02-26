@@ -16,7 +16,7 @@
 * 1: low work complexity; a low amount of work; very little (or no) uncertainty
 * 2: low work complexity; a medium amount of work; very little (or no) uncertainty
 * 3: medium work complexity; a medium amount of work; slight uncertainty
-* 4: high work complexity; a high amount of work; slight uncertainty
+* 4: high work complexity; a high amount of work; a medium level of uncertainty
 * 5: high work complexity; a high amount of work; high uncertainty
 
 
@@ -154,7 +154,7 @@
 |Requirement:|As an experimenter, I want to be able to register an arbitrary bar code (such as one of your favorite book) to act on a specific experiment result for a trial.|
 |Rationale:|So that I do not need to generate and print my own barcode.|
 |Risk level:| Low (Nice to have if decided to implement US 03.01.01)|
-|Story Points:|4|
+|Story Points:|5|
 |Status:|Not started| 
 
 
@@ -164,7 +164,7 @@
 |Requirement:|As an owner or experimenter, I want a profile with a unique username and my contact information.|
 |Rationale:|Having my contact information would make me reachable by other contributors where we can discuss our results.|
 |Risk level:|High|
-|Story Points:|5|
+|Story Points:|4|
 |Status:|Not started| 
 
 
@@ -173,7 +173,7 @@
 |Requirement:|As an owner or experimenter, I want to edit the contact information in my profile.|
 |Rationale:|My information is out of date and needs to be updated.|
 |Risk level:|Medium|
-|Story Points:|2|
+|Story Points:|1|
 |Status:|Not started| 
 
 
@@ -220,7 +220,7 @@
 |Requirement:|As an experimenter, I want to add Geo-location to experimental trials that need it.|
 |Rationale:|This will help other contributors gain a better understanding of how I achieved my results.|
 |Risk level:|Medium|
-|Story Points:|3|
+|Story Points:|4|
 |Status:|Not started| 
 
 
@@ -238,5 +238,5 @@
 |Requirement:|As an experimenter, I want to see a map of geo-locations of a geo-location enabled experiment.|
 |Rationale:|By doing so, I will be able to easily mark where I carried out my experiment, and also see all the locations where trials have been conducted for other experimenters.|
 |Risk level:|Low|
-|Story Points:|4|
+|Story Points:|5|
 |Status:|Not started| 

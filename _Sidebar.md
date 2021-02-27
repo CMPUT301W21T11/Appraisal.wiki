@@ -20,3 +20,6 @@
 
 **DELIVERABLES**
 * [Project Part 2](https://github.com/CMPUT301W21T11/Appraisal/wiki#project-part-2-deliverables)
+
+**SPRINTS**
+* [v1.0 alpha]

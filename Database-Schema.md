@@ -10,6 +10,10 @@ Documents: user_001
 
 Data: `first : "Ada" last : "Lovelace" born : 1815`
 
+[Data Model](https://firebase.google.com/docs/firestore/data-model)
+[Data Types](https://firebase.google.com/docs/firestore/manage-data/data-types)
+[Data Structure](https://firebase.google.com/docs/firestore/manage-data/structure-data)
+
 # Experiments Collection
 ## Structure
   * Exp_ID (Document) `subscriptions(int), minTrials(int), owner(string), type(string), desc(string), isEnded(boolean), isGeoRequired(boolean)`

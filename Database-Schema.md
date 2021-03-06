@@ -16,18 +16,18 @@ Data: `first : "Ada" last : "Lovelace" born : 1815`
 
 # Experiments Collection
 ## Structure
-  * Exp_ID (Document) `subscriptions(int), minTrials(int), owner(string), type(string), desc(string), isEnded(boolean), isGeoRequired(boolean)`
+  * Exp_ID (Document) `subscriptions(int), minTrials(int), owner(str), type(str), desc(str), region(str), isEnded(bool), isGeoRequired(bool)`
     * **Experimenters (Collection)**
-       * ExperimenterID (Document) `countTrials(int), isIgnored(boolean)`
+       * ExperimenterID (Document) `countTrials(int), isIgnored(bool)`
          * **Trial (Collection)**
-           * Trial_ID (Document) `date(int), geolocation(geopoint | string)`
+           * Trial_ID (Document) `date(int), geolocation(geopoint | str)`
 
 ## Usage
   * exp_001 `500, 3, John, Binomial, Pass or Fail, False`
     * **Experimenters**
        * user_001 `20, False`
          * **Trial**
-           * trial_001 `date(date and time), geolocation(geopoint | string)`
+           * trial_001 `2016-09-20 09:34:00, 53.52667785793429, -113.52644318267107 | Edmonton`
 
 # Users (Collection)
 # Forums (Collection)

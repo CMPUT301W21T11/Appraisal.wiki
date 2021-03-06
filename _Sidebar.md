@@ -6,7 +6,7 @@
 
 **[GUIDELINES](https://github.com/CMPUT301W21T11/Appraisal/wiki/Guidelines)**
 
-**[DB SCHEMA](https://github.com/CMPUT301W21T11/Appraisal/wiki/Database-Schema)
+**[DB SCHEMA](https://github.com/CMPUT301W21T11/Appraisal/wiki/Database-Schema)**
 
 **TOOLS**
 * [UML - Draw.io](https://app.diagrams.net/#G1ZQbz7IRf9WvZZP72k3Ain-y5OKX4sbM8)

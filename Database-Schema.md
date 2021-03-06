@@ -20,7 +20,7 @@ Data: `first : "Ada" last : "Lovelace" born : 1815`
     * **Experimenters (Collection)**
        * ExperimenterID (Document) `countTrials(int), isIgnored(bool)`
          * **Trial (Collection)**
-           * Trial_ID (Document) `date(int), geolocation(geopoint | str)`
+           * Trial_ID (Document) `date(date and time), geolocation(geopoint | str)`
 
 ## Usage
   * exp_001 `500, 3, John, Binomial, Pass or Fail, False`

@@ -15,7 +15,6 @@
 * Danh
    * Create UML
    * Connect Firebase
-   * Create Experiment Class
    * Integrate Code between Teams
 * Urvi
    * US ID's 001-003, 008
@@ -33,6 +32,7 @@
    * Create Firebase Schema
 * Justin
    * US ID's 006, 009, 016-018
+   * Create User Class
    * Create Firebase Scheme
    * Connect Firebase
 

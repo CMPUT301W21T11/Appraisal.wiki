@@ -17,21 +17,21 @@
    * Connect Firebase
    * Integrate Code between Teams
 * Urvi
-   * US ID's 001-003, 008
+   * US ID's 001-003
    * Create Firebase Schema
    * Connect Firebase
    * Create Experiment Class
 * Raamish
-   * US ID's 001-003, 008
+   * US ID's 001-003
 * Ayman
-   * US ID's 004, 005, 007
+   * US ID's 005, 007
 * Steven
-   * US ID's 004, 005, 007
+   * US ID's 005, 007
 * Mazen
-   * US ID's 006, 009, 016-018
+   * US ID's 016-018
    * Create Firebase Schema
 * Justin
-   * US ID's 006, 009, 016-018
+   * US ID's 016-018
    * Create User Class
    * Create Firebase Scheme
    * Connect Firebase

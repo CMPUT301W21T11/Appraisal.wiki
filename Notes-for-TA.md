@@ -1,0 +1,1 @@
+Add notes that the TA should know about for Part 3.

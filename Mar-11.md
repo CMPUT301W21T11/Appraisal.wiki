@@ -15,30 +15,30 @@
    * US ID's 005, 007(mostly completed)
 * Mazen 
    * Created Firebase Schema
-   * US ID's 016-018
+   * US ID's 016-017
 * Justin
    * Created Firebase Scheme
-   * US ID's 016-018
+   * US ID's 016-017
 
 **Tasks To Complete:**
 * Danh
    * Integrate Code between Teams
 * Urvi
    * Finish up US ID's 002, 003
-   * US ID 008
+   * US ID 018
 * Raamish
    * Finish up US ID's 002, 003
-   * US ID 008
+   * US ID 018
 * Ayman
    * Finish up US ID's 005, 007
-   * US ID 004 
+   * US ID 006, 009 
 * Steven
    * Finish up US ID's 005, 007
-   * US ID 004
+   * US ID 006, 009
 * Mazen
-   * US ID's 006, 009
+   * US ID's 004
 * Justin
-   * US ID's 006, 009
+   * US ID's 004
 * Everyone:
    * Update UML
    * Update UI if needed

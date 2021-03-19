@@ -27,7 +27,7 @@
 |Rationale:|So that other users could replicate and review my experiment.|
 |Risk level:|High|
 |Story Points:|5|
-|Status:|Not started|
+|Status:|Complete|
 
 
 |**US 01.02.01**|ID: 002|
@@ -36,7 +36,7 @@
 |Rationale:|Because the experiment is outdated or the experiment methodology is unsatisfactory.|
 |Risk level: |Medium (Uncommon but somewhat important)|
 |Story Points:|1|
-|Status:|Not started|       
+|Status:|Complete|       
 
 
 |**US 01.03.01**|ID: 003|
@@ -45,7 +45,7 @@
 |Rationale:|Because enough data has been collected or the data limit has been reached.|
 |Risk level:|High (too much data might break the app)|
 |Story Points:|1|
-|Status:|Not started| 
+|Status:|Complete| 
 
 
 |**US 01.04.01**|ID: 004|
@@ -54,7 +54,7 @@
 |Rationale:|Because I found it interesting and I’d like to see the results. I’d also like to replicate this experiment if possible.|
 |Risk level:|High|
 |Story Points:|2|
-|Status:|Not started| 
+|Status:|Complete| 
 
 
 |**US 01.05.01**|ID: 005|
@@ -63,7 +63,7 @@
 |Rationale:|Because I subscribed to the experiment and I can conduct the experiment.|
 |Risk level:|High|
 |Story Points:|5|
-|Status:|Not started|
+|Status:|Complete|
 
 
 |**US 01.06.01**|ID: 006|
@@ -72,7 +72,7 @@
 |Rationale:|So that I can quickly and easily visualize the experiment result.|
 |Risk level:|Medium (This is a pretty good way to visualize the result)|
 |Story Points:|3|
-|Status:|Not started|
+|Status:|Complete Locally|
 
 
 |**US 01.07.01**|ID: 007|
@@ -81,7 +81,7 @@
 |Rationale:|So that I can see the progress of the experiment and how the result evolves over time.|
 |Risk level:|Low (Not very useful but nice to have)|
 |Story Points:|4|
-|Status:|Not started|
+|Status:|Complete Locally|
 
 
 |**US 01.08.01**|ID: 008|
@@ -99,7 +99,7 @@
 |Rationale:|So that I can draw a statistical conclusion from my experiment.|
 |Risk level:|Low (Probably not a lot of people know what those statistics mean. Nice to have for people who knows)|
 |Story Points:|2|
-|Status:|Not started|
+|Status:|Complete Locally|
 
 
 ## Questions
@@ -165,7 +165,7 @@
 |Rationale:|Having my contact information would make me reachable by other contributors where we can discuss our results.|
 |Risk level:|High|
 |Story Points:|4|
-|Status:|Not started| 
+|Status:|Complete| 
 
 
 |**US 04.02.01**|ID: 017|
@@ -174,7 +174,7 @@
 |Rationale:|My information is out of date and needs to be updated.|
 |Risk level:|Medium|
 |Story Points:|1|
-|Status:|Not started| 
+|Status:|Complete| 
 
 
 |**US 04.03.01**|ID: 018|
@@ -183,7 +183,7 @@
 |Rationale:|This will allow me to get in touch with other contributors and ask them how they were able to achieve their results.|
 |Risk level:|Medium (It makes sense to read the contact info of other participants.)|
 |Story Points:|3|
-|Status:|Not started|
+|Status:|Complete|
 
 
 ## Searching
@@ -212,7 +212,7 @@
 |Rationale:|Some experiments I create are location-dependent, and knowing where an experimenter carried out the trials is important in understanding the results.|
 |Risk level:|Medium|
 |Story Points:|1| 
-|Status:|Not started|
+|Status:|Complete|
 
 
 |**US 06.02.01**|ID: 022|

@@ -36,5 +36,6 @@
    * Start Google Maps API, read documentation
    * US ID: 022
 * Urvi, Raamish
+   * Move trials to Participants tab, specific to each experimenter
    * US ID: 008
    * Searching US ID: 019, 018

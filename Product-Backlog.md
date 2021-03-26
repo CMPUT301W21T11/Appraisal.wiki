@@ -230,7 +230,7 @@
 |Rationale:| I would not like to share my location at all times, and I should be aware if a trial requires me to do so.|
 |Risk level:|Medium|
 |Story Points:|1|
-|Status:|Completed| 
+|Status:|Not Started| 
 
 
 |**US 06.04.01**|ID: 024|

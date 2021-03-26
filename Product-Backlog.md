@@ -45,7 +45,7 @@
 |Rationale:|Because enough data has been collected or the data limit has been reached.|
 |Risk level:|High (too much data might break the app)|
 |Story Points:|1|
-|Status:|Complete| 
+|Status:|Complete (Half done)| 
 
 
 |**US 01.04.01**|ID: 004|
@@ -230,7 +230,7 @@
 |Rationale:| I would not like to share my location at all times, and I should be aware if a trial requires me to do so.|
 |Risk level:|Medium|
 |Story Points:|1|
-|Status:|Not started| 
+|Status:|Completed| 
 
 
 |**US 06.04.01**|ID: 024|

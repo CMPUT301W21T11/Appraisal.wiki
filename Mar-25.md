@@ -14,9 +14,9 @@
 **Tasks To Complete:**
 * Steven, Ayman, Danh
    * Complete QR Codes and barcode with Firebase Integration
-   * US ID: 013, finish up 014, 015
+   * US ID: 013, 014, 015
 * Mazen, Justin
-   * US ID: finish up 022, 024
+   * US ID: 022, 024
 * Urvi, Raamish
    * US ID: 008
    * Questions US ID: 010, 011, 012

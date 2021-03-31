@@ -18,7 +18,7 @@
 
   * Feb [4](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Friday,-Feb-4), [11](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Feb-11), [18](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Feb-18), [25](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Feb-25)
   * Mar [4](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Mar-4), [11](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Mar-11), [18](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Mar-18), [25](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Mar-25)
-  * Apr [1](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Apr-1)
+  * Apr [1](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Apr-1), [8](https://github.com/CMPUT301W21T11/CMPUT301_Proj1/wiki/Apr-8)
 
 **DELIVERABLES**
 * [Project Part 2](https://github.com/CMPUT301W21T11/Appraisal/wiki#project-part-2-deliverables)

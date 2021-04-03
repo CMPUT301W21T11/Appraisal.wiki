@@ -8,6 +8,25 @@
    * US ID: 008
    * Questions US ID: 010, 011, 012
 
+## **Complete By April 2:**
+   * Ayman
+      * Complete Barcode with Firebase Integration (US ID: 015)
+      * Restrict Barcode for only Barcodes, not QR
+      * Notify user if barcode has already been implemented
+   * Steven   
+      * Connect barcode to Firebase
+   * Danh   
+      * Validate Publishing experiment - make sure description is filled out
+      * Change layout of Generate QR
+      * Check type of trial for generating QR code
+   * Mazen
+      * Hide geolocation buttons if Geolocation required is NO
+   * Justin
+      * Fix Red marker for Geolocation
+      * Move scan button to outside
+   * Urvi
+      * Restrict feature(check forum) to minimum number of trials
+
 ## **Tasks To Complete For Part 4 Submission:**
 * Saturday
    * Refactor and clean up code, Add missing Javadocs
@@ -38,22 +57,3 @@
       * Justin
    * Update Wiki Page     
       * Urvi
-
-## **Complete By April 2:**
-   * Ayman
-      * Complete Barcode with Firebase Integration (US ID: 015)
-      * Restrict Barcode for only Barcodes, not QR
-      * Notify user if barcode has already been implemented
-   * Steven   
-      * Connect barcode to Firebase
-   * Danh   
-      * Validate Publishing experiment - make sure description is filled out
-      * Change layout of Generate QR
-      * Check type of trial for generating QR code
-   * Mazen
-      * Hide geolocation buttons if Geolocation required is NO
-   * Justin
-      * Fix Red marker for Geolocation
-      * Move scan button to outside
-   * Urvi
-      * Restrict feature(check forum) to minimum number of trials

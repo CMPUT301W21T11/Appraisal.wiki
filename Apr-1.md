@@ -25,7 +25,7 @@
       * Fix Red marker for Geolocation
       * Move scan button to outside
    * Urvi
-      * Restrict feature(check forum) to minimum number of trials
+      * Restrict ending feature to minimum number of trials
 
 ## **Tasks To Complete For Part 4 Submission:**
 * Saturday

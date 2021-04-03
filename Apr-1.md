@@ -11,10 +11,10 @@
 ## **Complete By April 2:**
    * Ayman
       * Complete Barcode with Firebase Integration (US ID: 015)
-      * Restrict Barcode for only Barcodes, not QR
-      * Notify user if barcode has already been implemented
+      * Restrict Barcode Scanner for only Barcodes, not QR
+      * Notify user if barcode has already been added
    * Steven   
-      * Connect barcode to Firebase
+      * Connect Barcode to Firebase
    * Danh   
       * Validate Publishing experiment - make sure description is filled out
       * Change layout of Generate QR

@@ -1,4 +1,4 @@
-**Completed:**
+## **Completed:**
 * Steven, Ayman, Danh
    * QR Codes with Firebase Integration
    * US ID: 013, 014
@@ -8,7 +8,7 @@
    * US ID: 008
    * Questions US ID: 010, 011, 012
 
-**Tasks To Complete For Part 4 Submission:**
+## **Tasks To Complete For Part 4 Submission:**
 * Saturday
    * Refactor and clean up code, Add missing Javadocs
       * Steven, Danh
@@ -39,7 +39,7 @@
    * Update Wiki Page     
       * Urvi
 
-**Complete By April 2:**
+## **Complete By April 2:**
    * Ayman
       * Complete Barcode with Firebase Integration (US ID: 015)
       * Restrict Barcode for only Barcodes, not QR

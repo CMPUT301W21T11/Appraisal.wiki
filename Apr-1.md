@@ -36,6 +36,8 @@
       * Everyone
    * Make Script & Mock Record demo
       * Urvi, Mazen
+   * Reset Firebase
+      * Urvi
 * Tuesday 
    * Change UI to make it look better (Convert all layouts to Constraint)     
       * Dahn, Justin, Ayman

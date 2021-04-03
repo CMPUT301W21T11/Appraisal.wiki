@@ -9,7 +9,7 @@
    * US ID: 022 mostly done, 023 
 * Urvi, Raamish
    * Moved trials to Participants tab, specific to each experimenter
-   * Searching US ID: 019, 018
+   * Searching US ID: 018, 019, 020
 
 **Tasks To Complete:**
 * Steven, Ayman, Danh

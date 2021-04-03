@@ -39,8 +39,8 @@
    * Reset Firebase
       * Urvi
 * Tuesday 
-   * Change UI to make it look better (Convert all layouts to Constraint)     
-      * Dahn, Justin, Ayman
+   * Change UI to make it look better (Convert all layouts to Constraint, add notification when trial is successfully added)     
+      * Danh, Justin, Ayman
 * Wednesday
    * Record demo
       * Urvi, Mazen

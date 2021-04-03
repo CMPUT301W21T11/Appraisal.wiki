@@ -3,3 +3,5 @@
 
 # Part 3
 ![](https://github.com/CMPUT301W21T11/Appraisal/blob/master/doc/UML/mar_19.png)
+
+# Part 4

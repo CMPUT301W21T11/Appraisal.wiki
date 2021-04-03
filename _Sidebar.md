@@ -22,6 +22,8 @@
 
 **DELIVERABLES**
 * [Project Part 2](https://github.com/CMPUT301W21T11/Appraisal/wiki#project-part-2-deliverables)
+* [Project Part 3](https://github.com/CMPUT301W21T11/Appraisal/wiki#-project-part-3-deliverables)
+* [Project Part 4](https://github.com/CMPUT301W21T11/Appraisal/wiki#-project-part-4-deliverables)
 
 **SPRINTS**
 * [v1.0 alpha]

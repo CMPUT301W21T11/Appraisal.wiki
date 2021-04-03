@@ -31,5 +31,16 @@
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UI-Storyboard-Sequences#part-3">User Interface Storyboard Sequences</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UML-Class-Diagram#part-3">Object-Oriented Analysis (UML)</a></li>
     <li><a href="https://cmput301w21t11.github.io">Java Docs (Website)</a></li>
-   <li>Sprint Planning and Reviews: check Meeting Notes in SideBar</li>
+    <li>Sprint Planning and Reviews: check Meeting Notes in SideBar</li>
+</ul>
+
+<h3> Project Part 4 Deliverables</h3>
+<ul>
+    <li><a >Notes for TA</a></li>
+    <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/Product-Backlog">Product Backlog</a></li>
+    <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UI-Mockup#part-4">User Interface Mockup</a></li>
+    <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UI-Storyboard-Sequences#part-4">User Interface Storyboard Sequences</a></li>
+    <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UML-Class-Diagram#part-4">Object-Oriented Analysis (UML)</a></li>
+    <li><a >Java Docs (Website)</a></li>
+    <li>Sprint Planning and Reviews: check Meeting Notes in SideBar</li>
 </ul>

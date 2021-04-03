@@ -45,7 +45,7 @@
 |Rationale:|Because enough data has been collected or the data limit has been reached.|
 |Risk level:|High (too much data might break the app)|
 |Story Points:|1|
-|Status:|Complete (Half done)| 
+|Status:|Complete| 
 
 
 |**US 01.04.01**|ID: 004|
@@ -72,7 +72,7 @@
 |Rationale:|So that I can quickly and easily visualize the experiment result.|
 |Risk level:|Medium (This is a pretty good way to visualize the result)|
 |Story Points:|3|
-|Status:|Complete Locally|
+|Status:|Complete|
 
 
 |**US 01.07.01**|ID: 007|
@@ -81,7 +81,7 @@
 |Rationale:|So that I can see the progress of the experiment and how the result evolves over time.|
 |Risk level:|Low (Not very useful but nice to have)|
 |Story Points:|4|
-|Status:|Complete Locally|
+|Status:|Complete|
 
 
 |**US 01.08.01**|ID: 008|
@@ -90,7 +90,7 @@
 |Rationale:|It is to prevent trolls, bots, and spammers from contaminating the experiment.|
 |Risk level:|Medium (Having a way to moderate experimenters is significant)|
 |Story Points:|1|
-|Status:|Not started|
+|Status:|Complete|
 
 
 |**US 01.09.01**|ID: 009|
@@ -99,7 +99,7 @@
 |Rationale:|So that I can draw a statistical conclusion from my experiment.|
 |Risk level:|Low (Probably not a lot of people know what those statistics mean. Nice to have for people who knows)|
 |Story Points:|2|
-|Status:|Complete Locally|
+|Status:|Complete|
 
 
 ## Questions
@@ -109,7 +109,7 @@
 |Rationale:|So that I could ask for more clarification or details.|
 |Risk level:|Medium (Fairly important to have a way to communicate but have workarounds)|
 |Story Points:|4|
-|Status:|Not started|
+|Status:|Complete|
 
 
 |**US 02.02.01**|ID: 011|
@@ -118,7 +118,7 @@
 |Rationale:|It is so that I can answer those questions raised by the participants.|
 |Risk level:|Medium (Required if decided to implement 02.01.01)|
 |Story Points:|3|
-|Status:|Not started| 
+|Status:|Complete| 
 
 
 |**US 02.03.01**|ID: 012|
@@ -127,7 +127,7 @@
 |Rationale:| It is so that I do not need to ask duplicate questions and to potentially help with other’s questions.|
 |Risk level:|Medium (Required if decided to implement 02.01.01)|
 |Story Points:|2|
-|Status:|Not started| 
+|Status:|Complete| 
 
 
 ## QR Codes
@@ -137,7 +137,7 @@
 |Rationale:|So that I can quickly switch to the experiment and record the result without manually opening the app.|
 |Risk level:|Low (Not a critical feature, given that the user can already do that via the app)|
 |Story Points:|3|
-|Status:|Not started| 
+|Status:|In Progress| 
 
 
 |**US 03.02.01**|ID: 014|
@@ -146,7 +146,7 @@
 |Rationale:|Because it is often easier to scan QR code than manually opening the app.|
 |Risk level:|Low (Not a critical feature, given that the user can already do that via the app)|
 |Story Points:|5|
-|Status:|Not started|
+|Status:|In Progress|
 
 
 |**US 03.03.01**|ID: 015|
@@ -155,7 +155,7 @@
 |Rationale:|So that I do not need to generate and print my own barcode.|
 |Risk level:| Low (Nice to have if decided to implement US 03.01.01)|
 |Story Points:|5|
-|Status:|Not started| 
+|Status:|In Progress| 
 
 
 ## User profile
@@ -193,7 +193,7 @@
 |Rationale:|So that I can find the experiments I’m interested in more efficiently.|
 |Risk level:|High (can’t subscribe to an experiment if you can’t find one)|
 |Story Points:|3|
-|Status:|Not started| 
+|Status:|Complete| 
 
 
 |**US 05.02.01**|ID: 020|
@@ -202,7 +202,7 @@
 |Rationale:|So that I don’t need to click into the experiment every time I want to check its details.|
 |Risk level:|Medium (It will be nice to know the details of an experiment at a glance)|
 |Story Points:|2|
-|Status:|Not started|
+|Status:|Complete|
 
 
 ## Location
@@ -221,7 +221,7 @@
 |Rationale:|This will help other contributors gain a better understanding of how I achieved my results.|
 |Risk level:|Medium|
 |Story Points:|4|
-|Status:|Not started| 
+|Status:|In Progress| 
 
 
 |**US 06.03.01**|ID: 023|
@@ -230,7 +230,7 @@
 |Rationale:| I would not like to share my location at all times, and I should be aware if a trial requires me to do so.|
 |Risk level:|Medium|
 |Story Points:|1|
-|Status:|Not Started| 
+|Status:|Completed| 
 
 
 |**US 06.04.01**|ID: 024|
@@ -239,4 +239,4 @@
 |Rationale:|By doing so, I will be able to easily mark where I carried out my experiment, and also see all the locations where trials have been conducted for other experimenters.|
 |Risk level:|Low|
 |Story Points:|5|
-|Status:|Not started| 
+|Status:|Completed| 

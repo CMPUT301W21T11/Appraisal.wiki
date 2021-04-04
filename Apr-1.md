@@ -57,5 +57,5 @@
       * Urvi, Justin
    * Generate Javadoc HTML
       * Justin
-   * Update Wiki Page     
+   * Update Wiki Page (firebase schema and all links)
       * Urvi

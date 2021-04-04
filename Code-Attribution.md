@@ -1,5 +1,5 @@
 # Code Attribution
-Search Function Implementation
+**Search Function Implementation**
 
 Source: https://stackoverflow.com/questions/11840344/android-custom-arrayadapter-doesnt-refresh-after-filter. 
 

@@ -43,4 +43,5 @@
     <li><a >Java Docs (Website)</a></li>
     <li><a >Demo Video</a></li>
     <li>Sprint Planning and Reviews: check Meeting Notes in SideBar</li>
+    <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/Code-Attribution">Code Attribution</a></li>
 </ul>

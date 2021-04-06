@@ -40,7 +40,7 @@
       * Urvi
 * Tuesday 
    * Change UI to make it look better (Convert all layouts to Constraint, add notification when trial is successfully added)     
-      * Danh, Justin, Ayman
+      * Danh, Justin, Ayman, Raamish
 * Wednesday
    * Record demo
       * Urvi, Mazen

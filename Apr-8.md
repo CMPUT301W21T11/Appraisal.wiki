@@ -3,3 +3,4 @@ Questions:
 * Do we include the Parcelable methods in the Experiment class on the UML?
 * How to display abstract methods?
 * How to display static methods?
+* How to show double composition?

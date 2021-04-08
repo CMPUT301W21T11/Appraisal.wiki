@@ -137,7 +137,7 @@
 |Rationale:|So that I can quickly switch to the experiment and record the result without manually opening the app.|
 |Risk level:|Low (Not a critical feature, given that the user can already do that via the app)|
 |Story Points:|3|
-|Status:|In Progress| 
+|Status:|Complete| 
 
 
 |**US 03.02.01**|ID: 014|
@@ -146,7 +146,7 @@
 |Rationale:|Because it is often easier to scan QR code than manually opening the app.|
 |Risk level:|Low (Not a critical feature, given that the user can already do that via the app)|
 |Story Points:|5|
-|Status:|In Progress|
+|Status:|Complete|
 
 
 |**US 03.03.01**|ID: 015|
@@ -155,7 +155,7 @@
 |Rationale:|So that I do not need to generate and print my own barcode.|
 |Risk level:| Low (Nice to have if decided to implement US 03.01.01)|
 |Story Points:|5|
-|Status:|In Progress| 
+|Status:|Complete| 
 
 
 ## User profile
@@ -221,7 +221,7 @@
 |Rationale:|This will help other contributors gain a better understanding of how I achieved my results.|
 |Risk level:|Medium|
 |Story Points:|4|
-|Status:|In Progress| 
+|Status:|Complete| 
 
 
 |**US 06.03.01**|ID: 023|
@@ -230,7 +230,7 @@
 |Rationale:| I would not like to share my location at all times, and I should be aware if a trial requires me to do so.|
 |Risk level:|Medium|
 |Story Points:|1|
-|Status:|Completed| 
+|Status:|Complete| 
 
 
 |**US 06.04.01**|ID: 024|
@@ -239,4 +239,4 @@
 |Rationale:|By doing so, I will be able to easily mark where I carried out my experiment, and also see all the locations where trials have been conducted for other experimenters.|
 |Risk level:|Low|
 |Story Points:|5|
-|Status:|Completed| 
+|Status:|Complete| 

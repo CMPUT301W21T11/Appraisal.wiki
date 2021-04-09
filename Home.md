@@ -36,6 +36,7 @@
 
 <h3> Project Part 4 Deliverables</h3>
 <ul>
+    <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/Notes-For-TA---Part-4">Notes for TA</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/Product-Backlog">Product Backlog</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UI-Mockup#part-4">User Interface Mockup</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UI-Storyboard-Sequences#part-4">User Interface Storyboard Sequences</a></li>

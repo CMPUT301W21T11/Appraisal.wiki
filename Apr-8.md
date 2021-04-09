@@ -4,3 +4,4 @@ Questions:
 * How to display abstract methods?
 * How to display static methods?
 * How to show double composition?
+* Do we include private methods like in TrialResultsOverTime?

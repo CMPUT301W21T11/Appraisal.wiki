@@ -68,5 +68,10 @@ Author: https://stackoverflow.com/users/11027716/mahmoud-zaher <br>
 License: CC BY-SA 3.0 <br>
 
 ## Camera Scanner Activity
-Author: SmallAcademy (https://www.youtube.com/channel/UCR1t5eSmLxLUdBnK2XwZOuw) <br>
-URL: https://www.youtube.com/watch?v=Iuj4CuWjYF8
+Source: https://www.youtube.com/watch?v=Iuj4CuWjYF8 <br>
+Author: SmallAcademy (https://www.youtube.com/channel/UCR1t5eSmLxLUdBnK2XwZOuw) 
+
+## QR Code Fragment
+Source: https://developers.google.com/ml-kit/vision/barcode-scanning/android
+License: Apache License Version 2.0 <br>
+Author: 2020 Google LLC <br>

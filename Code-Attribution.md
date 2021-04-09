@@ -24,8 +24,13 @@ Source: https://github.com/googlemaps/android-samples/blob/df3d129b7624b2fc0a93b
 License: Apache License Version 2.0 <br>
 Author: 2020 Google LLC <br>
 
+Source: https://github.com/android/location-samples/blob/main/LocationUpdates/app/src/main/java/com/google/android/gms/location/sample/locationupdates/MainActivity.java <br>
+License: Apache License Version 2.0 <br>
+Author: 2020 Google LLC <br>
+
 Source:  https://stackoverflow.com/questions/16416041/zoom-to-fit-all-markers-on-map-google-maps-v2 <br>
 Question: https://stackoverflow.com/q/16416041 <br>
 Answer: https://stackoverflow.com/a/59544743 <br> 
 Author: https://stackoverflow.com/users/11027716/mahmoud-zaher <br> 
 License: CC BY-SA 3.0
+

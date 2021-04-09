@@ -6,3 +6,4 @@ Questions:
 * How to show double composition?
 * Do we include private methods like in TrialResultsOverTime?
 * Do we include UI attributes(buttons and textViews) and firebase attributes(Document and Collection References)?
+* Do we include onCreate methods?

@@ -27,11 +27,11 @@ URL: https://developer.android.com/guide/topics/ui/layout/recyclerview
 
 
 # Firestore
-Source: https://firebase.google.com/docs/firestore/manage-data/structure-data
-Source: https://firebase.google.com/docs/firestore/manage-data/add-data
-Source: https://firebase.google.com/docs/firestore/query-data/get-data
-Source: https://firebase.google.com/docs/firestore/query-data/listen
-Source: https://firebase.google.com/docs/firestore/query-data/queries
+Source: https://firebase.google.com/docs/firestore/manage-data/structure-data <br>
+Source: https://firebase.google.com/docs/firestore/manage-data/add-data <br>
+Source: https://firebase.google.com/docs/firestore/query-data/get-data <br>
+Source: https://firebase.google.com/docs/firestore/query-data/listen <br>
+Source: https://firebase.google.com/docs/firestore/query-data/queries <br>
 License: Apache License Version 2.0 <br>
 Author: 2020 Google LLC <br>
 

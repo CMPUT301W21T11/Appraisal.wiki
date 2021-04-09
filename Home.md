@@ -30,7 +30,7 @@
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UI-Mockup#part-3">User Interface Mockup</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UI-Storyboard-Sequences#part-3">User Interface Storyboard Sequences</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UML-Class-Diagram#part-3">Object-Oriented Analysis (UML)</a></li>
-    <li><a href="https://cmput301w21t11.github.io">Java Docs (Website)</a></li>
+    <li><a href="https://cmput301w21t11.github.io/part3/">Java Docs (Website)</a></li>
     <li>Sprint Planning and Reviews: check Meeting Notes in SideBar</li>
 </ul>
 

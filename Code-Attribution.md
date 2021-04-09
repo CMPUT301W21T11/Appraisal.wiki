@@ -1,30 +1,27 @@
 # Code Attribution
-**Search Function Implementation** <br>
+Search Function Implementation <br>
 Source: https://stackoverflow.com/questions/11840344/android-custom-arrayadapter-doesnt-refresh-after-filter <br>
 Question: https://stackoverflow.com/q/11840344 <br>
 Answer: https://stackoverflow.com/a/11919802 <br>
 Author: https://stackoverflow.com/users/1025019/m-jesse <br>
-License: CC BY-SA 3.0 
+License: CC BY-SA 3.0 <br>
 
-**ViewTrialActivity for Ignoring Experimenters**
+# ViewTrialActivity for Ignoring Experimenters
+Source: https://stackoverflow.com/questions/48043461/how-can-i-change-constraint-programmatically/48044912 <br>
+Question: https://stackoverflow.com/q/48043461 <br>
+Answer: https://stackoverflow.com/a/48044912 <br>
+Author: https://stackoverflow.com/users/8700123/sal <br>
+License: CC BY-SA 3.0 <br>
 
- Sal, 2017-12-31, CC BY-SA 2.5, https://stackoverflow.com/questions/48043461/how-can-i-change-constraint-programmatically/48044912 
 
-
-
-Specific Activity / Adapter
-Author: Google 
-URL: https://developer.android.com/guide/navigation/navigation-swipe-view-2#java
-URL2: https://developer.android.com/training/animation/screen-slide-2<br><br>
+# Specific Activity / Adapter
+Author: Google <br>
+URL: https://developer.android.com/guide/navigation/navigation-swipe-view-2#java <br>
+URL2: https://developer.android.com/training/animation/screen-slide-2 <br>
     
-RecyclerView Idea / Adapter Layout
-Author: Steven Heung (CCID: syheung) && Google
-URL: https://developer.android.com/guide/topics/ui/layout/recyclerview
-
-<p>
-    In ViewTrialActivity we used:
-    Sal, 2017-12-31, CC BY-SA 2.5, https://stackoverflow.com/questions/48043461/how-can-i-change-constraint-programmatically/48044912
-
+# RecyclerView Idea / Adapter Layout
+Author: Steven Heung (CCID: syheung) and Google <br>
+URL: https://developer.android.com/guide/topics/ui/layout/recyclerview <br>
 
 # Firestore
 Source: https://firebase.google.com/docs/firestore/manage-data/structure-data <br>
@@ -60,7 +57,7 @@ Source:  https://stackoverflow.com/questions/16416041/zoom-to-fit-all-markers-on
 Question: https://stackoverflow.com/q/16416041 <br>
 Answer: https://stackoverflow.com/a/59544743 <br> 
 Author: https://stackoverflow.com/users/11027716/mahmoud-zaher <br> 
-License: CC BY-SA 3.0
+License: CC BY-SA 3.0 <br>
 
 
 

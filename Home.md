@@ -40,7 +40,7 @@
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UI-Mockup#part-4">User Interface Mockup</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UI-Storyboard-Sequences#part-4">User Interface Storyboard Sequences</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UML-Class-Diagram#part-4">Object-Oriented Analysis (UML)</a></li>
-    <li><a >Java Docs (Website)</a></li>
+    <li><a href="https://cmput301w21t11.github.io/part4/">Java Docs (Website)</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/Code-Attribution">Code Attribution</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/tree/master/app/src/androidTest/java/com/example/appraisal">Intent Tests</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/tree/master/app/src/test/java/com/example/appraisal/backend">Unit Tests</a></li>

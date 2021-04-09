@@ -6,6 +6,11 @@ Answer: https://stackoverflow.com/a/11919802 <br>
 Author: https://stackoverflow.com/users/1025019/m-jesse <br>
 License: CC BY-SA 3.0 <br>
 
+# QR Code
+Source: https://zxing.github.io/zxing/apidocs/
+Author: https://github.com/zxing/zxing/graphs/contributors
+License: Apache License Version 2.0 
+
 # ViewTrialActivity for Ignoring Experimenters
 Source: https://stackoverflow.com/questions/48043461/how-can-i-change-constraint-programmatically/48044912 <br>
 Question: https://stackoverflow.com/q/48043461 <br>

@@ -18,6 +18,9 @@ Answer: https://stackoverflow.com/a/48044912 <br>
 Author: https://stackoverflow.com/users/8700123/sal <br>
 License: CC BY-SA 3.0 <br>
 
+# Trial
+The idea of using enum to hold constant variables (instead of public static class) is taken from <br>
+URL: https://stackoverflow.com/questions/66066/what-is-the-best-way-to-implement-constants-in-java <br>
 
 # Specific Activity / Adapter
 Author: Google <br>

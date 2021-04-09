@@ -7,3 +7,7 @@ Questions:
 * Do we include private methods like in TrialResultsOverTime?
 * Do we include UI attributes(buttons and textViews) and firebase attributes(Document and Collection References)?
 * Do we include onCreate methods?
+
+Demo on Thursday at 6:33pm
+* 8 minutes total - 5 min video, 3 min q&a
+* 

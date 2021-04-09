@@ -16,13 +16,15 @@ Data: `first : "Ada" last : "Lovelace" born : 1815`
 
 
 
-# Experiments Collection
+# Experiments (Collection)
 ## Structure
-  * Exp_ID (Document) `subscriptions(int), minTrials(int), owner(str), type(str), desc(str), region(str), isEnded(bool), isGeoRequired(bool)`
-    * **Experimenters (Collection)**
-       * ExperimenterID (Document) `countTrials(int), isIgnored(bool)`
-         * **Trial (Collection)**
-           * Trial_ID (Document) `date(date and time), geolocation(geopoint | str)`
+  * Exp_ID (Document) `description(String), experimenters(ArrayList), isEnded(Boolean), isGeolocationRequired(Boolean), isPublished(Boolean), minTrials(Integer), numOfQuestions(Integer), numOfTrials(Integer), owner(String), type(String), region(String), rules(String), type(String)`
+    * **Questions (Collection)**
+       * Question_ID (Document) `countTrials(Integer), isIgnored(Boolean)`
+          * **Replies (Collection)**
+             * Reply_ID (Document) `reply(String)`
+    * **Trial (Collection)**
+       * Trial_ID (Document) `date(Date), experimenterID(String), geolocation([latitude and longitude]), result(String)`
 
 ## Usage
   * exp_001 `500, 3, John, Binomial, Pass or Fail, False`
@@ -33,10 +35,4 @@ Data: `first : "Ada" last : "Lovelace" born : 1815`
 
 # Users (Collection)
 ## Structure
-   * UserID [email(string), phone# (int)]
-     * **Subscriptions
-        * ExpID
-	  * **MyExperiments (owned by user)
-	      * ExpID
-
-# Forums (Collection)
+   * User_ID (Document) `mySubscriptions(ArrayList), numOfMyExp(Integer), phoneNumber(Integer), userEmail(String), userName(String)`

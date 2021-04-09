@@ -11,6 +11,20 @@ License: CC BY-SA 3.0
  Sal, 2017-12-31, CC BY-SA 2.5, https://stackoverflow.com/questions/48043461/how-can-i-change-constraint-programmatically/48044912 
 
 
+
+Specific Activity / Adapter
+Author: Google 
+URL: https://developer.android.com/guide/navigation/navigation-swipe-view-2#java
+URL2: https://developer.android.com/training/animation/screen-slide-2<br><br>
+    
+RecyclerView Idea / Adapter Layout
+Author: Steven Heung (CCID: syheung) && Google
+URL: https://developer.android.com/guide/topics/ui/layout/recyclerview
+
+<p>
+    In ViewTrialActivity we used:
+    Sal, 2017-12-31, CC BY-SA 2.5, https://stackoverflow.com/questions/48043461/how-can-i-change-constraint-programmatically/48044912
+
 # Geolocation
 Source: https://github.com/googlemaps/android-samples/blob/df3d129b7624b2fc0a93be8e28c4111884f1578b/tutorials/java/MapWithMarker/app/src/main/java/com/example/mapwithmarker/MapsMarkerActivity.java <br>
 License: Apache License Version 2.0 <br>

@@ -1,37 +1,37 @@
 # Code Attribution
-Search Function Implementation <br>
+## Search Function Implementation <br>
 Source: https://stackoverflow.com/questions/11840344/android-custom-arrayadapter-doesnt-refresh-after-filter <br>
 Question: https://stackoverflow.com/q/11840344 <br>
 Answer: https://stackoverflow.com/a/11919802 <br>
 Author: https://stackoverflow.com/users/1025019/m-jesse <br>
 License: CC BY-SA 3.0 <br>
 
-# QR Code
+## QR Code
 Source: https://zxing.github.io/zxing/apidocs/ <br>
 Author: https://github.com/zxing/zxing/graphs/contributors <br>
 License: Apache License Version 2.0 <br>
 
-# ViewTrialActivity for Ignoring Experimenters
+## ViewTrialActivity for Ignoring Experimenters
 Source: https://stackoverflow.com/questions/48043461/how-can-i-change-constraint-programmatically/48044912 <br>
 Question: https://stackoverflow.com/q/48043461 <br>
 Answer: https://stackoverflow.com/a/48044912 <br>
 Author: https://stackoverflow.com/users/8700123/sal <br>
 License: CC BY-SA 3.0 <br>
 
-# Trial
+## Trial
 The idea of using enum to hold constant variables (instead of public static class) is taken from <br>
 URL: https://stackoverflow.com/questions/66066/what-is-the-best-way-to-implement-constants-in-java <br>
 
-# Specific Activity / Adapter
+## Specific Activity / Adapter
 Author: Google <br>
 URL: https://developer.android.com/guide/navigation/navigation-swipe-view-2#java <br>
 URL2: https://developer.android.com/training/animation/screen-slide-2 <br>
     
-# RecyclerView Idea / Adapter Layout
+## RecyclerView Idea / Adapter Layout
 Author: Steven Heung (CCID: syheung) and Google <br>
 URL: https://developer.android.com/guide/topics/ui/layout/recyclerview <br>
 
-# Firestore
+## Firestore
 Source: https://firebase.google.com/docs/firestore/manage-data/structure-data <br>
 Source: https://firebase.google.com/docs/firestore/manage-data/add-data <br>
 Source: https://firebase.google.com/docs/firestore/query-data/get-data <br>
@@ -40,7 +40,7 @@ Source: https://firebase.google.com/docs/firestore/query-data/queries <br>
 License: Apache License Version 2.0 <br>
 Author: 2020 Google LLC <br>
 
-# Geolocation
+## Geolocation
 Source: https://github.com/googlemaps/android-samples/blob/df3d129b7624b2fc0a93be8e28c4111884f1578b/tutorials/java/MapWithMarker/app/src/main/java/com/example/mapwithmarker/MapsMarkerActivity.java <br>
 License: Apache License Version 2.0 <br>
 Author: 2020 Google LLC <br>

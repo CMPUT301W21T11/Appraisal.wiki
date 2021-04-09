@@ -67,5 +67,6 @@ Answer: https://stackoverflow.com/a/59544743 <br>
 Author: https://stackoverflow.com/users/11027716/mahmoud-zaher <br> 
 License: CC BY-SA 3.0 <br>
 
-
-
+## Camera Scanner Activity
+Author: SmallAcademy (https://www.youtube.com/channel/UCR1t5eSmLxLUdBnK2XwZOuw) <br>
+URL: https://www.youtube.com/watch?v=Iuj4CuWjYF8

@@ -1,20 +1,31 @@
 # Code Attribution
-**Search Function Implementation**
-
-Source: https://stackoverflow.com/questions/11840344/android-custom-arrayadapter-doesnt-refresh-after-filter. 
-
-Question: https://stackoverflow.com/q/11840344
-
-Answer: https://stackoverflow.com/a/11919802
-
-Author: https://stackoverflow.com/users/1025019/m-jesse
-   
-License: CC BY-SA 3.0
-
-Date: March 22, 2021
+**Search Function Implementation** <br>
+Source: https://stackoverflow.com/questions/11840344/android-custom-arrayadapter-doesnt-refresh-after-filter <br>
+Question: https://stackoverflow.com/q/11840344 <br>
+Answer: https://stackoverflow.com/a/11919802 <br>
+Author: https://stackoverflow.com/users/1025019/m-jesse <br>
+License: CC BY-SA 3.0 
 
 **ViewTrialActivity for Ignoring Experimenters**
 
- Sal, 2017-12-31, CC BY-SA 2.5, https://stackoverflow.com/questions/48043461/how-can-i-change-constraint-programmatically/48044912
+ Sal, 2017-12-31, CC BY-SA 2.5, https://stackoverflow.com/questions/48043461/how-can-i-change-constraint-programmatically/48044912 
 
- 
+
+# Geolocation
+Source: https://github.com/googlemaps/android-samples/blob/df3d129b7624b2fc0a93be8e28c4111884f1578b/tutorials/java/MapWithMarker/app/src/main/java/com/example/mapwithmarker/MapsMarkerActivity.java <br>
+License: Apache License Version 2.0 <br>
+Author: 2020 Google LLC <br>
+
+Source: https://github.com/googlemaps/android-samples/blob/df3d129b7624b2fc0a93be8e28c4111884f1578b/tutorials/java/CurrentPlaceDetailsOnMap/app/src/main/java/com/example/currentplacedetailsonmap/MapsActivityCurrentPlace.java <br> 
+License: Apache License Version 2.0 <br>
+Author: 2020 Google LLC <br>
+
+Source: https://github.com/googlemaps/android-samples/blob/df3d129b7624b2fc0a93be8e28c4111884f1578b/tutorials/java/StyledMap/app/src/main/java/com/example/styledmap/MapsActivityRaw.java <br>
+License: Apache License Version 2.0 <br>
+Author: 2020 Google LLC <br>
+
+Source:  https://stackoverflow.com/questions/16416041/zoom-to-fit-all-markers-on-map-google-maps-v2 <br>
+Question: https://stackoverflow.com/q/16416041 <br>
+Answer: https://stackoverflow.com/a/59544743 <br> 
+Author: https://stackoverflow.com/users/11027716/mahmoud-zaher <br> 
+License: CC BY-SA 3.0

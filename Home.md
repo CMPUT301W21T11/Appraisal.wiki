@@ -42,6 +42,8 @@
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UML-Class-Diagram#part-4">Object-Oriented Analysis (UML)</a></li>
     <li><a >Java Docs (Website)</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/Code-Attribution">Code Attribution</a></li>
+    <li><a href="https://github.com/CMPUT301W21T11/Appraisal/tree/master/app/src/androidTest/java/com/example/appraisal">Intent Tests</a></li>
+    <li><a href="https://github.com/CMPUT301W21T11/Appraisal/tree/master/app/src/test/java/com/example/appraisal/backend">Unit Tests</a></li>
     <li><a >Demo Video</a></li>
     <li>Sprint Planning and Reviews: check Meeting Notes in SideBar</li>
 </ul>

@@ -31,7 +31,7 @@
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UI-Storyboard-Sequences#part-3">User Interface Storyboard Sequences</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/UML-Class-Diagram#part-3">Object-Oriented Analysis (UML)</a></li>
     <li><a href="https://cmput301w21t11.github.io/part3/">Java Docs (Website)</a></li>
-    <li>Sprint Planning and Reviews: check Meeting Notes in SideBar</li>
+    <li>Sprint Planning and Reviews: check Meeting Notes on the side bar</li>
 </ul>
 
 <h3> Project Part 4 Deliverables</h3>
@@ -46,5 +46,5 @@
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/tree/master/app/src/androidTest/java/com/example/appraisal">Intent Tests</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/tree/master/app/src/test/java/com/example/appraisal/backend">Unit Tests</a></li>
     <li><a >Demo Video</a></li>
-    <li>Sprint Planning and Reviews: check Meeting Notes in SideBar</li>
+    <li>Sprint Planning and Reviews: check Meeting Notes on the side bar</li>
 </ul>

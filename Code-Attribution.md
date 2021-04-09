@@ -7,9 +7,9 @@ Author: https://stackoverflow.com/users/1025019/m-jesse <br>
 License: CC BY-SA 3.0 <br>
 
 # QR Code
-Source: https://zxing.github.io/zxing/apidocs/
-Author: https://github.com/zxing/zxing/graphs/contributors
-License: Apache License Version 2.0 
+Source: https://zxing.github.io/zxing/apidocs/ <br>
+Author: https://github.com/zxing/zxing/graphs/contributors <br>
+License: Apache License Version 2.0 <br>
 
 # ViewTrialActivity for Ignoring Experimenters
 Source: https://stackoverflow.com/questions/48043461/how-can-i-change-constraint-programmatically/48044912 <br>

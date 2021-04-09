@@ -25,6 +25,16 @@ URL: https://developer.android.com/guide/topics/ui/layout/recyclerview
     In ViewTrialActivity we used:
     Sal, 2017-12-31, CC BY-SA 2.5, https://stackoverflow.com/questions/48043461/how-can-i-change-constraint-programmatically/48044912
 
+
+# Firestore
+Source: https://firebase.google.com/docs/firestore/manage-data/structure-data
+Source: https://firebase.google.com/docs/firestore/manage-data/add-data
+Source: https://firebase.google.com/docs/firestore/query-data/get-data
+Source: https://firebase.google.com/docs/firestore/query-data/listen
+Source: https://firebase.google.com/docs/firestore/query-data/queries
+License: Apache License Version 2.0 <br>
+Author: 2020 Google LLC <br>
+
 # Geolocation
 Source: https://github.com/googlemaps/android-samples/blob/df3d129b7624b2fc0a93be8e28c4111884f1578b/tutorials/java/MapWithMarker/app/src/main/java/com/example/mapwithmarker/MapsMarkerActivity.java <br>
 License: Apache License Version 2.0 <br>

@@ -185,6 +185,14 @@
 |Story Points:|3|
 |Status:|Complete|
 
+|**US 04.04.01**|ID: 025|
+|:-----------|:-----------------------------------------------------------------------------------------------------------|
+|Requirement:|As an owner or experimenter, I do not want to log into my application using a username and password.|
+|Rationale:|This will make it easier for users to participate in an experiment.|
+|Risk level:|High|
+|Story Points:|5|
+|Status:|Complete|
+
 
 ## Searching
 |**US 05.01.01**|ID: 019|

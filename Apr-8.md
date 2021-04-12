@@ -42,3 +42,4 @@
 
 Demo on Thursday at 6:33pm
 * 8 minutes total - 5 min video, 3 min q&a
+* Person showing video should have an emulator open in case of questions

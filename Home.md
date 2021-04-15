@@ -45,6 +45,6 @@
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/wiki/Code-Attribution">Code Attribution</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/tree/master/app/src/androidTest/java/com/example/appraisal">Intent Tests</a></li>
     <li><a href="https://github.com/CMPUT301W21T11/Appraisal/tree/master/app/src/test/java/com/example/appraisal/backend">Unit Tests</a></li>
-    <li><a href="https://youtu.be/6lxa-uAGuDU">Code Attribution</a>Demo Video</li>
+    <li><a href="https://youtu.be/6lxa-uAGuDU">Demo Video</a></li>
     <li>Sprint Planning and Reviews: check Meeting Notes on the side bar</li>
 </ul>
